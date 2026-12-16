@@ -92,6 +92,50 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/awdawdawd3599/roblox-
 loadstring(game:HttpGet("https://raw.githubusercontent.com/awdawdawd3599/roblox-scripts/main/knockout-auto-timing.luau"))()
 ```
 
+## More scripts
+
+**flashpoint-speed-script** - FLASHPOINT speed. B or the SPEED button toggles it; the bar only shows while it is on.
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/awdawdawd3599/roblox-scripts/main/flashpoint-speed-script.luau"))()
+```
+
+**geekville-autofarm** - Geekville autofarm
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/awdawdawd3599/roblox-scripts/main/geekville-autofarm.luau"))()
+```
+
+**geekbound-autofarm** - GeekBound farm bench: cash drops, diner shifts, job list, quest tracker, safe mode.
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/awdawdawd3599/roblox-scripts/main/geekbound-autofarm.luau"))()
+```
+
+**unfinished** - The Wild West - bank gold / money / doors / vendor / TNT automation.
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/awdawdawd3599/roblox-scripts/main/unfinished.luau"))()
+```
+
+**untitled-wheelie-game-speed-changer** - Untitled Wheelie Game - Total Speed & Acceleration Changer
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/awdawdawd3599/roblox-scripts/main/untitled-wheelie-game-speed-changer.luau"))()
+```
+
+**bloxng-car-tuner** - BloxNG [CRASH PHYSICS] - Car Tuner
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/awdawdawd3599/roblox-scripts/main/bloxng-car-tuner.luau"))()
+```
+
+**not-finished** - WCUE Hub v2.5 | Morph Stealer (FIXED - Actually Saves)
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/awdawdawd3599/roblox-scripts/main/not-finished.luau"))()
+```
+
 ## RoChess
 
 **rochess-best-move** - Shows the best move on the board. RightControl = on/off.
@@ -110,14 +154,14 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/awdawdawd3599/roblox-
 
 ## Towers of Fortune
 
-**towers-barrier** - Invisible floor that catches falls. F3 = on/off, F4 = set height here.
-
-```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/awdawdawd3599/roblox-scripts/main/towers-barrier.luau"))()
-```
-
 **towers-mouse-unlock** - Free or lock the mouse. H = on/off.
 
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/awdawdawd3599/roblox-scripts/main/towers-mouse-unlock.luau"))()
+```
+
+**towers-barrier** - Invisible floor that catches falls. F3 = on/off, F4 = set height here.
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/awdawdawd3599/roblox-scripts/main/towers-barrier.luau"))()
 ```
